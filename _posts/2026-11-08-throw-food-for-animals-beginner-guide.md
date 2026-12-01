@@ -1,8 +1,10 @@
 ---
-title: "Throw Food For Animals 초보 공략: 먹이 던져서 동물 모으는 법"
+title: "Throw Food For Animals 초보 공략: 먹이 던지는 순서부터 변이·크기 배수까지"
 description: "로블록스 동접 4위 Throw Food For Animals. 먹이 던져서 동물 모으고 돈 버는 게임이야. 처음 할 때 알아야 할 순서랑 행운 올리는 법 정리함."
 categories: [game]
-tags: [Throw Food For Animals, 동물 먹이 던지기, 로블록스 공략, 로블록스 인기게임, 타이쿤]
+redirect_from:
+  - /game/throw-food-for-animals-mutations-sizes/
+tags: [Throw Food For Animals, 동물 먹이 던지기, 로블록스 공략, 변이, 뮤테이션, 타이쿤]
 header:
   teaser: "/assets/images/posts/throw-food-for-animals-beginner-guide/e8b4deada305.jpg"
 ---
@@ -59,14 +61,35 @@ header:
 
 - 좋은 먹이일수록 날아가는 동안 행운이 더 많이 붙어.
 - 던지는 중에 화면에 행운 수치가 떠. 이걸 보면 지금 거리가 충분한지 알 수 있어.
-- 결과 카드에 **NEW!**가 뜨면 처음 잡은 동물이고, **LUCKY!**나 **SUPER LUCKY!**가 뜨면 특별한 변종이 나온 거야.
+- 결과 카드에 **NEW!**가 뜨면 처음 잡은 동물이고, **LUCKY!**나 **SUPER LUCKY!**가 뜨면 변이나 큰 크기가 붙은 거야. 이게 얼마나 큰 차이인지는 바로 아래에 정리했어.
+
+## 변이·크기는 곱해져
+
+동물을 잡을 때 **변이**(Mutation)와 **크기**(Size)를 따로 한 번씩 굴려. 아래 확률은 보통 던지기 기준이고, 공략 사이트 세 곳의 숫자가 같았어.
+
+| 변이 | 확률 | 수익 배수 |
+|---|---|---|
+| 골드 | 13% | 1.5배 |
+| 다이아몬드 | 4% | 3배 |
+| 에메랄드 | 2% | 5배 |
+| 루비 | 1% | 10배 |
+| 무지개 | 0.5% | 20배 |
+
+변이를 다 더해도 20.5%라서, 열 번 중 여덟 번은 변이 없이 나와. 크기는 **빅**(15%, 1.5배)부터 한 단계마다 1.5배씩 커져서 **기간틱**(0.12%)이 7.59배, 맨 위 **인피니트**(0.005%)는 38배 이상이야. 인피니트의 정확한 최댓값은 공략마다 "이상"이라고만 적혀 있어서 아직 확실하지 않아.
+
+중요한 건 두 배수가 **곱해진다**는 거야. 그래서 이름만 보고 고르면 손해 봐.
+
+- 변이 없는 기간틱(7.59배)이 다이아몬드 빅(3 × 1.5 = 4.5배)보다 많이 벌어.
+- 골드 휴지(1.5 × 3.38 = 약 5.1배)가 그냥 에메랄드(5배)보다 조금 더 벌어.
+- 최고 조합인 무지개 인피니트는 760배인데, 확률을 곱하면 평균 400만 번에 한 번이야. 노리고 하는 조합은 아니야.
+
+정리하면 종류별로 곱한 배수가 제일 높은 애를 하나씩 남기고, 같은 이름·변이·크기가 겹치면 팔아도 돼. 로벅스로 사는 **럭키 던지기**(Lucky Throw)를 쓰면 무지개 확률이 크게 오른다고 하는데, 철봉이랑 좋은 먹이로도 행운은 공짜로 올릴 수 있어.
 
 ## 동물은 '초당 수익' 보고 배치해
 
 - 잡기만 하고 가방에 두면 **돈을 한 푼도 안 벌어.** 꼭 내 땅에 올려.
 - 땅에 둘 수 있는 자리가 정해져 있어서, 좋은 동물을 잡으면 약한 애랑 바꿔.
 - 동물 메뉴의 **베스트 장착**(Equip Best)을 누르면 제일 많이 버는 애들로 알아서 채워줘.
-- 이름이 같아도 **황금 변종이나 크기**에 따라 버는 돈이 달라. 팔기 전에 수익부터 확인해.
 - 땅에 둔 동물은 게임을 꺼도 계속 돈을 벌어.
 - 왼쪽의 **도감**(Index)에서 한 구역 동물을 다 모으면 보너스 돈을 줘.
 
@@ -108,5 +131,7 @@ header:
 - [Throw Food For Animals Beginners Guide - Bloxodes](https://bloxodes.com/articles/throw-food-for-animals-beginners-guide)
 - [Throw Food For Animals Luck Guide - Bloxodes](https://bloxodes.com/articles/throw-food-for-animals-luck-guide)
 - [Throw Food For Animals Wiki - Bloxodes](https://bloxodes.com/wiki/throw-food-for-animals)
+- [Throw Food For Animals Mutations and Sizes - Of Zen and Computing](https://www.ofzenandcomputing.com/throw-food-for-animals-mutations-and-sizes/)
+- [Throw Food For Animals Mutations Guide - Bloxodes](https://bloxodes.com/articles/throw-food-for-animals-mutations-guide)
 - [Throw Food For Animals Animals - game.guide](https://www.game.guide/throw-food-for-animals/animals)
 - [Roblox Top Playing Now 차트 - Endgame Tools](https://endgametools.com/en/roblox/charts)
